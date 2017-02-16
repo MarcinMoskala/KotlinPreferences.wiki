@@ -1,1 +1,3 @@
 Welcome to the KotlinPreferences wiki!
+
+Here are information about KotlinPreferences usage. It is actually pretty simple library. [Here](https://github.com/MarcinMoskala/KotlinPreferences/wiki/How-it-works%3F) you can find full description how it actually works. It can be also used from Java parts of project (more information about it [here](https://github.com/MarcinMoskala/KotlinPreferences/wiki/Usage-from-Java)). If you want to keep types that  are containing objects which needs special Gson converters, then read [this](https://github.com/MarcinMoskala/KotlinPreferences/wiki/Setting-gson). This is most often useful for DateTime objects from JodaTime or other types from outer libraries. 
