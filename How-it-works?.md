@@ -123,4 +123,4 @@ public final class TestKt {
 }
 ```
 
-So the practice supports the theory :D
+So the practice supports the theory :D Node that this can be used from Java files. More info [here](https://github.com/MarcinMoskala/KotlinPreferences/wiki/Usage-from-Java).
