@@ -63,6 +63,8 @@ fun getCanEatPie(receiver: SharedPreferences, value: Boolean) {
 }
 ```
 
+Also node that while in JVM everything needs to be located in classes, all top level functions and properties are packed into class. By default it's name is this file name + Kt. This example is located in Test.kt file, so it would be located in TestKt class (it can be changed by [@file:JvmName annotation](https://kotlinlang.org/docs/reference/java-to-kotlin-interop.html#package-level-functions)). 
+
 Enough with theory, let's look at real code that is an output from compilation. This is Java code made form decompilation of JVM bytecode created as a result of Kotlin code compilation:
 
 ```java
@@ -101,6 +103,7 @@ public final class TestKt {
 ```
 
 After small clean-up it looks following:
+
 ```java
 public final class TestKt {
    @NotNull
