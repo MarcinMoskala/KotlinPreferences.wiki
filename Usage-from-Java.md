@@ -1,4 +1,4 @@
-Library was not designed to be used from Java, but in fact everything in Kotlin is prepared for that. [Here](How it works?) is description how this library works, and it is also answer why it's usage in Java looks this way. Supposting that all properties definitions are located in Preferences.kt file that looks this way:
+Library was not designed to be used from Java, but in fact everything in Kotlin is prepared for that. [Here](https://github.com/MarcinMoskala/KotlinPreferences/wiki/How-it-works%3F) is description how this library works, and it is also answer why it's usage in Java looks this way. Supposting that all properties definitions are located in Preferences.kt file that looks this way:
 
 ```kotlin
 var SharedPreferences.pieBaked: Int by bindToPreferenceField(0)
@@ -14,4 +14,4 @@ PreferencesKt.getAllPieInTheWorld(sharedPreferences)
 PreferencesKt.setAllPieInTheWorld(sharedPreference, 10L);
 ```
 
-Full explanation is located [here](How it works?).
+Full explanation is located [here](https://github.com/MarcinMoskala/KotlinPreferences/wiki/How-it-works%3F).
