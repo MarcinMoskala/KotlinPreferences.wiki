@@ -29,7 +29,7 @@ fun SharedPreferences.getCanEatPie(value: Boolean) {
 }
 ```
 
-Also node that this are extension functions. Extension functions are compiled to function with receiver on parameter:
+Also node that this are extension functions. Extension functions are compiled to function with receiver on first parameter:
 
 ```kotlin
 val canEatPie$delegate = bindToPreferenceField(true)
